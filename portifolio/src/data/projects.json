@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "jota-cafeteria",
+    "name": "Jota Cafeteria",
+    "shortDescription": "Atividade escolar simulando pedidos em uma cafeteria.",
+    "longDescription": "Projeto entregue como atividade (arquivo zip) contendo interface e lógica para simular pedidos, cálculos de totais e interação via JavaScript.",
+    "objective": "Praticar manipulação do DOM, cálculos de pedidos e layout responsivo para uma cafeteria.",
+    "features": [
+      "Listagem de itens do menu",
+      "Adicionar/remover itens do pedido",
+      "Cálculo do total do pedido",
+      "Persistência simples via localStorage (sugestão)"
+    ],
+    "challenges": "Gerenciar estado apenas com DOM, organizar assets dentro do zip e adaptar layout para mobile.",
+    "learned": "Melhor entendimento de HTML/CSS/JS, manipulação do DOM e organização de arquivos.",
+    "improvements": [
+      "Converter para React com componentes",
+      "Adicionar backend para persistência",
+      "Melhorar UI e testes automatizados"
+    ],
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "thumbnail": "/public/projects/jota-cafeteria/thumbnail.svg",
+    "repo": "https://github.com/Jota194/Jota-cafeteria"
+  }
+]

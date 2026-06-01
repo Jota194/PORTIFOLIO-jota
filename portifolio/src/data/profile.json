@@ -1,0 +1,23 @@
+{
+  "fullName": "João Pedro Duarte Munhoz",
+  "age": 16,
+  "specialty": "Engenheiro de Software em Formação — Desenvolvedor Front‑end",
+  "course": "Desenvolvimento de Sistemas (abril/2025 — novembro/2026)",
+  "schoolYear": "2º ano do ensino médio",
+  "class": "Turma V1 de Desenvolvimento de Sistemas",
+  "email": "joaopedro.dm.senai@gmail.com",
+  "github": "https://github.com/Jota194/Jota-cafeteria",
+  "linkedin": "https://www.linkedin.com/in/joaopedro/",
+  "objectives": "Desejo iniciar minha carreira como desenvolvedor front‑end júnior, entregando interfaces acessíveis, responsivas e centradas no usuário. Busco aprender práticas profissionais de engenharia de software, contribuir com projetos reais e open‑source, e evoluir para posições de maior responsabilidade técnica, agregando eficiência, usabilidade e valores éticos ao mercado de tecnologia.",
+  "miniBio": "Sou estudante de Desenvolvimento de Sistemas desde abril de 2025, com conclusão prevista para novembro de 2026. Tenho 16 anos, curso o 2º ano do ensino médio e faço parte da turma V1. Além dos estudos, treino e ensino jiu‑jitsu para crianças, o que reforça minha disciplina e habilidade de transmissão de conhecimento. Sou apaixonado por interfaces bem desenhadas, lógica de programação e por transformar ideias em aplicações úteis.",
+  "techStack": {
+    "Linguagens": ["HTML5", "CSS3", "JavaScript", "TypeScript (estudando)"] ,
+    "Frameworks": ["React", "React Router"],
+    "Estilização": ["CSS Modules", "Tailwind CSS (estudando)"] ,
+    "BackEnd": ["Node.js (noções)", "Express (noções)"],
+    "Bancos": ["MySQL (básico)", "MongoDB (noções)"],
+    "Ferramentas": ["Git", "GitHub", "VS Code", "Figma", "Vite", "Docker (estudando)"],
+    "Testes": ["Jest (estudando)"],
+    "Outros": ["Acessibilidade (WCAG)", "Responsive Design", "CI/CD (noções)"]
+  }
+}
